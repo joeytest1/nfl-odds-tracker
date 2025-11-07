@@ -1,0 +1,74 @@
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding-bottom: 2rem;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.error {
+  background-color: #ff4444;
+  color: white;
+  padding: 1rem;
+  margin: 1rem auto;
+  max-width: 1200px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.no-games {
+  text-align: center;
+  color: white;
+  padding: 4rem 2rem;
+}
+
+.no-games h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.no-games p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.games-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.day-section {
+  margin-bottom: 3rem;
+}
+
+.day-header {
+  color: white;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  padding-left: 0.5rem;
+  border-left: 4px solid #ffd700;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .games-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .day-header {
+    font-size: 1.5rem;
+  }
+}

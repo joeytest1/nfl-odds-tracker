@@ -1,0 +1,157 @@
+.game-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.game-header {
+  margin-bottom: 1rem;
+}
+
+.game-time {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.matchup {
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 1rem;
+}
+
+.team {
+  display: flex;
+  align-items: center;
+  margin: 0.5rem 0;
+}
+
+.team-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.at-symbol {
+  margin-left: 0.5rem;
+  font-size: 0.9rem;
+  color: #999;
+}
+
+.bookmaker-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 0.75rem;
+}
+
+.bookmaker-tab {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+  border: 1px solid #ddd;
+  background: #f8f8f8;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+}
+
+.bookmaker-tab:hover {
+  background: #e8e8e8;
+}
+
+.bookmaker-tab.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-color: #667eea;
+}
+
+.odds-container {
+  margin-top: 1rem;
+}
+
+.odds-section {
+  margin-bottom: 1.5rem;
+}
+
+.odds-title {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.odds-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.odds-cell {
+  background: #f8f9fa;
+  padding: 0.75rem;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.team-abbr {
+  font-size: 0.75rem;
+  color: #666;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.spread-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #333;
+}
+
+.odds-value {
+  font-size: 0.95rem;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.last-update {
+  font-size: 0.8rem;
+  color: #999;
+  text-align: right;
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+.no-odds {
+  text-align: center;
+  color: #999;
+  padding: 2rem;
+  font-style: italic;
+}
+
+@media (max-width: 480px) {
+  .bookmaker-tab {
+    font-size: 0.75rem;
+    padding: 0.4rem 0.6rem;
+  }
+
+  .team-name {
+    font-size: 1rem;
+  }
+
+  .spread-value {
+    font-size: 1.1rem;
+  }
+}
