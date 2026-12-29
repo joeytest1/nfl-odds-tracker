@@ -1,3 +1,7 @@
+@AGENTS.md
+
+AGENTS.md is current. Where the older text below conflicts with it, follow AGENTS.md.
+
 # CLAUDE.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
